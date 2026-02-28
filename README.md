@@ -1,2 +1,2 @@
 # Collab-party
-Create a collaboration party
+List of members
